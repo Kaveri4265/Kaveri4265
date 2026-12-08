@@ -1,16 +1,41 @@
-## Hi there 👋
+### **Hello there, I'm Kaveri! 👋** 
 
-<!--
-**Kaveri4265/Kaveri4265** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Second-year BSc (Hons) Computer Science student at the University of Mauritius.
 
-Here are some ideas to get you started:
+💻 Interested in Artificial Intelligence, software development, scientific research and space technology.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Selected Team Projects – Team Algo-Rhythm**
+
+🚀 **AstraPulse – NASA Space Apps Challenge 2026**
+
+An offline-capable astronaut health-monitoring decision-support prototype.
+
+My involvement: Research, presentation preparation and collaborative team activities.
+
+View Repository: https://github.com/shruti-beegoo/NASA-SpaceAppChallenge-Team-Algo-Rhythm.git 
+
+💰 **Trustline – UoM Finnovate 2026**
+
+An AI-assisted financial solution recognised among the Top 5 finalist teams.
+
+My involvement: Collaborative project activities, presentation preparation and team coordination.
+
+View Repository: https://github.com/shruti-beegoo/ALGO-RHYTHM.git 
+
+🌱 **AquaHarvest Mauritius – AI Innovation Challenge 2026 (ongoing)**
+
+An AI-assisted smart irrigation and sustainable gardening project combining soil monitoring, sensor technology and a web-based dashboard.
+
+My involvement: Collaborative project activities and development and arduino coding
+
+
+**Research & Publication**
+
+🔬 **Research Intern – Mauritius Research and Innovation Council (MRIC), Space Unit (2025).**
+
+📄 **Published author: Islands of the Future: How Satellites Can Help Small Island Developing States Flourish by 2050, published in Human Futures 2025 (WFSF).**
+View magazine here: https://drive.google.com/file/d/1l1NktzFI6ek4jMxMJW-Q61dOIhm-qrki/view?usp=sharing 
+
+**Connect With Me**
+
+LinkedIn: www.linkedin.com/in/kaveri-shaili-sookoyee-74893a2a8 
