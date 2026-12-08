@@ -12,7 +12,7 @@ An offline-capable astronaut health-monitoring decision-support prototype.
 
 My involvement: Research, presentation preparation and collaborative team activities.
 
-View Repository: https://github.com/shruti-beegoo/NASA-SpaceAppChallenge-Team-Algo-Rhythm.git 
+View Team Repository: https://github.com/shruti-beegoo/NASA-SpaceAppChallenge-Team-Algo-Rhythm 
 
 💰 **Trustline – UoM Finnovate 2026**
 
@@ -20,13 +20,13 @@ An AI-assisted financial solution recognised among the Top 5 finalist teams.
 
 My involvement: Collaborative project activities, presentation preparation and team coordination.
 
-View Repository: https://github.com/shruti-beegoo/ALGO-RHYTHM.git 
+View Team Repository: https://github.com/shruti-beegoo/ALGO-RHYTHM 
 
 🌱 **AquaHarvest Mauritius – AI Innovation Challenge 2026 (ongoing)**
 
 An AI-assisted smart irrigation and sustainable gardening project combining soil monitoring, sensor technology and a web-based dashboard.
 
-My involvement: Collaborative project activities and development and arduino coding
+My involvement: Collaborative project activities and development and arduino programming
 
 
 **Research & Publication**
